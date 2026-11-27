@@ -1,0 +1,8 @@
+[build]
+  publish = "www"
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/api/yt"
+  to = "/.netlify/functions/yt"
+  status = 200
